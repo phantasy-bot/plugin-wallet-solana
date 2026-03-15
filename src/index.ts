@@ -1,27 +1,42 @@
-import { BasePlugin, PluginManifest, PluginTool } from "@phantasy/core";
+import { BasePlugin, type PluginTool } from "@phantasy/agent/plugins";
 
-export class UwalletUsolanaPlugin extends BasePlugin {
-  readonly name = "wallet-solana";
-  readonly version = "1.0.0";
+export class WalletSolanaPlugin extends BasePlugin {
+  name = "wallet-solana";
+  version = "2.0.0";
+  description = "Solana wallet provider plugin for Phantasy.";
 
-  getManifest(): PluginManifest {
-    return {
-      name: this.name,
-      version: this.version,
-      description: "wallet-solana plugin for Phantasy",
-      author: "Phantasy",
-      license: "BUSL-1.1",
-      repository: "https://github.com/phantasy-bot/plugin-wallet-solana",
-    };
-  }
+  protected displayName = "Wallet Solana";
+  protected category = "finance";
+  protected tags = ["wallet","solana","payments","finance"];
+  protected permissions = ["internet"];
+  protected workspace = "business" as const;
+  protected extensionKind = "integration" as const;
+  protected adminSurface =   {
+    "tabId": "wallet-solana",
+    "label": "Wallet Solana",
+    "section": "business",
+    "workspace": "business",
+    "kind": "generic",
+    "keywords": [
+      "wallet",
+      "solana",
+      "payments",
+      "finance"
+    ]
+  } as const;
+  protected configSchema =   {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  };
 
   getTools(): PluginTool[] {
     return [];
   }
-
-  async initialize(): Promise<void> {
-    console.log("[UwalletUsolanaPlugin] Initialized");
-  }
 }
 
-export default UwalletUsolanaPlugin;
+export default WalletSolanaPlugin;

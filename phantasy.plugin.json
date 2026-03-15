@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-wallet-solana",
+  "version": "2.0.0",
+  "description": "Solana wallet provider plugin for Phantasy.",
+  "displayName": "Wallet Solana",
+  "workspace": "business",
+  "extensionKind": "integration",
+  "adminSurface": {
+    "tabId": "wallet-solana",
+    "label": "Wallet Solana",
+    "section": "business",
+    "workspace": "business",
+    "kind": "generic",
+    "keywords": [
+      "wallet",
+      "solana",
+      "payments",
+      "finance"
+    ]
+  }
+}

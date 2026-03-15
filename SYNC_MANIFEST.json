@@ -1,0 +1,67 @@
+{
+  "slug": "plugin-wallet-solana",
+  "packageName": "@phantasy/plugin-wallet-solana",
+  "displayName": "Wallet Solana",
+  "description": "Solana wallet provider plugin for Phantasy.",
+  "workspace": "business",
+  "extensionKind": "integration",
+  "category": "finance",
+  "tags": [
+    "wallet",
+    "solana",
+    "payments",
+    "finance"
+  ],
+  "permissions": [
+    "internet"
+  ],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-wallet-solana",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "scaffold-package",
+  "phase": "scaffold-only",
+  "repoExists": true,
+  "npmPublished": false,
+  "phantasy": {
+    "displayName": "Wallet Solana",
+    "category": "finance",
+    "tags": [
+      "wallet",
+      "solana",
+      "payments",
+      "finance"
+    ],
+    "workspace": "business",
+    "extensionKind": "integration",
+    "permissions": [
+      "internet"
+    ],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "wallet-solana",
+      "label": "Wallet Solana",
+      "section": "business",
+      "workspace": "business",
+      "kind": "generic",
+      "keywords": [
+        "wallet",
+        "solana",
+        "payments",
+        "finance"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-15T15:23:37.123Z"
+}
